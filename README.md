@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-My Python solutions, ordered by problem number. For [Reverse Linked List](206.%20Reverse%20Linked%20List), I kept both the iterative and recursive versions so the two approaches can be compared side by side.
+My Python solutions, ordered by problem number.
 
 | Problem | Python solution |
 | --- | --- |
